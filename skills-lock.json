@@ -53,13 +53,13 @@
       "source": "lernapps/tooling",
       "sourceType": "github",
       "skillPath": "skills/archetypes/lernapps-explainer/SKILL.md",
-      "computedHash": "aaaf5a7ef727f5425b7e5a74e6c56806603eeb5230ec71a6c9591b249ea4db53"
+      "computedHash": "3fe862b779d7bf7693124a7c766793fdffadb6d8cb647280d6dbdd3915133d22"
     },
     "lernapps-explainer-design": {
       "source": "lernapps/tooling",
       "sourceType": "github",
       "skillPath": "skills/archetypes/lernapps-explainer-design/SKILL.md",
-      "computedHash": "6678ceae49bf8260b3ef24c67ef732307e0a4a72ba3ae2d1fff68641b9ab7c7f"
+      "computedHash": "98474bff680673dc570ffda40677ed328a7bfbca56480b5921b2bc06d246a845"
     },
     "lernapps-explainer-self-assessment": {
       "source": "lernapps/tooling",
