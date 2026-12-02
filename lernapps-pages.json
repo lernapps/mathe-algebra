@@ -1,6 +1,7 @@
 {
   "format": 1,
   "strand": "mathematik/algebra",
+  "recapSkip": true,
   "pages": [
     {
       "path": "raetsel/recap-rechengesetze/",
