@@ -4,7 +4,7 @@
 listing and the review hold it to. Read the section of the rule a finding names.
 
 Contents: `one-competency-per-page`, `prerequisites-in-order`, `competencies-on-map`, `content-matches-competencies`,
-`recap-names-competencies`.
+`recap-names-competencies`, `recap-no-setting`.
 
 ## `one-competency-per-page`: One page per competency
 
@@ -82,3 +82,23 @@ know, the page's text has to say.
 
 - The text names each competency of `recap`, with its name (`name.de`) or its "Ich kann …" sentence (`iCan`) from
   `https://lernapps.net/apps/map/<subject>.json`. Best as a short self-check at the start of the page.
+
+## `recap-no-setting`: A recap page at the start brings no setting of its own
+
+```rule
+id: recap-no-setting
+scope: tooling
+severity: warning
+```
+
+"Loslegen" in the catalog leads to the first page of the app, a recap page included (runtime 0.36). Every recap page
+shows a banner with a button to the next lesson page, so a learner who knows the topic skips the recap with one click, and
+that page shows the app's `intro` in a box. What the first lesson page needs still belongs in `intro` or on that page: a learner may skip the recap.
+
+- A recap page before the first learning page repeats prerequisites from the learning map. Setting, characters and
+  material of the app belong in `intro` in `src/app.yaml`: the runtime shows it on the start page and in a box above
+  the first learning page. Or write them on the first learning page.
+- The check warns about a figure on such a recap page: a picture of the app's own world is no prerequisite from the
+  map. A figure that only repeats a prerequisite may stay.
+- The review reads the text for the same fault (`topic-has-exercises`): a recap page that explains something new.
+- A recap page later in the app is reached on the way through it; the check leaves it alone.
