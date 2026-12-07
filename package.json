@@ -12,7 +12,7 @@
   },
   "devDependencies": {
     "@lernapps/app-templates": "^0.38.0",
-    "@lernapps/tooling": "^0.22.0",
+    "@lernapps/tooling": "^0.23.3",
     "fast-check": "4.10.2",
     "typescript": "6.0.3",
     "vite-plus": "1.4.0",
