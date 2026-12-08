@@ -35,7 +35,7 @@
       "source": "lernapps/tooling",
       "sourceType": "github",
       "skillPath": "skills/content/lernapps-content-questions/SKILL.md",
-      "computedHash": "65a2b9213210ec0981a4f649a2ce2afdde793880a3dce1abf794696046f27eac"
+      "computedHash": "eef547a4243b52368530fcdbb359952fc35f5cdf8a0a5f8ed2d70aa0500487b4"
     },
     "lernapps-content-research": {
       "source": "lernapps/tooling",
@@ -47,7 +47,7 @@
       "source": "lernapps/tooling",
       "sourceType": "github",
       "skillPath": "skills/content/lernapps-exercise-patterns/SKILL.md",
-      "computedHash": "6dc78980d4b5a368e5efded390eb6b5a32d4dffb2e8823ef92ea258ca5c33454"
+      "computedHash": "0d253d2d843407725adf16c511d4927341a5adbb1d43f8062bbf2753418bd2ed"
     },
     "lernapps-explainer": {
       "source": "lernapps/tooling",
@@ -59,7 +59,7 @@
       "source": "lernapps/tooling",
       "sourceType": "github",
       "skillPath": "skills/archetypes/lernapps-explainer-design/SKILL.md",
-      "computedHash": "a533102dc6337b78299ee0b991eff6bd7aa0223fbbbe7596bd1b92b7e51b4e66"
+      "computedHash": "a8b4c40d0ea5a2e838bcb79ae22d56f600b4aec81be9438c4d3342ebb126afb0"
     },
     "lernapps-explainer-self-assessment": {
       "source": "lernapps/tooling",
@@ -77,7 +77,7 @@
       "source": "lernapps/tooling",
       "sourceType": "github",
       "skillPath": "skills/process/lernapps-learner-check/SKILL.md",
-      "computedHash": "fc4078ece0a4e3d0e04b880725b0ca976de191db66d0f7da712b92009f82380f"
+      "computedHash": "d77766a16a362a8218c64a674d439b8d6ee4f90033598d2373342eeb4af74b1f"
     },
     "lernapps-listing": {
       "source": "lernapps/tooling",
