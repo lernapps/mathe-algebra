@@ -53,7 +53,7 @@
       "source": "lernapps/tooling",
       "sourceType": "github",
       "skillPath": "skills/archetypes/lernapps-explainer/SKILL.md",
-      "computedHash": "1d748402993a53cc27b91cdf8fd413442f2a2eaaf10345a087c7c9b085a8a5ff"
+      "computedHash": "57c489d0bb4d45d3cab7773f9ce861c80f26124c05c5826b54640ffbe83020c9"
     },
     "lernapps-explainer-design": {
       "source": "lernapps/tooling",
